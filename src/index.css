@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sage-50: #f2fcf5;
+  --color-sage-100: #e6f7eb;
+  --color-sage-200: #86EFAC;
+  --color-soft-blue: #BFDBFE;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-800 font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .healing-gradient {
+    background: radial-gradient(circle at 0% 0%, var(--color-sage-100) 0%, transparent 50%),
+                radial-gradient(circle at 100% 100%, var(--color-soft-blue) 0%, transparent 50%);
+  }
+  
+  .glass {
+    @apply bg-white/70 backdrop-blur-md border border-white/20;
+  }
+}
